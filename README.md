@@ -10,4 +10,4 @@ This repository holds downloads only. The source code is private and is not publ
 
 Questions, refunds or problems: vorelci@gmail.com, or open an issue here.
 
-Built by Rishik Rontala. Published by Hari Kakadiya.
+Built by Rishik Rontala.
